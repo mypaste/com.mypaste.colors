@@ -28,6 +28,12 @@ cd src && CGO_ENABLED=0 go build -trimpath ./cmd/mypaste-colors
 
 The released archive carries the `colors` binary beside the manifest (darwin arm64 and amd64) plus the page.
 
+## 致谢
+
+HEX、RGB 与 HSL 的读数按 CSS Color 4 的定义换算：https://www.w3.org/TR/css-color-4/ 。每日取色与命名由本项目自己的算法决定，不含第三方代码。
+
+窗口、主题与剪贴板由 MyPaste 宿主提供：https://github.com/mypaste 。
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
